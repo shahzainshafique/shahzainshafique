@@ -9,7 +9,7 @@ I work on the parts of a system that are load-bearing and unglamorous: build too
 ### Projects
 
 - **[benchguard](https://github.com/shahzainshafique/benchguard)** ([npm](https://www.npmjs.com/package/benchguard)): finds the lines in your code that get slow as your data grows, using the tests you already have. Run `npx benchguard scan` in any project with tests.
-- **[Relay](https://shahzainshafique.github.io/relay/)**: a browser game with a daily obstacle course that its players build together. You get one real run a day, then you set a trap for everyone after you. [Play the demo](https://shahzainshafique.github.io/relay/), where the other players are bots.
+- **[Relay](https://shahzainshafique.github.io/relay/)**: a browser game with a daily obstacle course that its players build together. You get one real run a day, then you set a trap for everyone after you. [Play the demo](https://shahzainshafique.github.io/relay/), where the other players are bots, or [today's real course](https://relay-game-iota.vercel.app/).
 - **[BookMyDoc](https://github.com/shahzainshafique/BookMyDoc)**: a doctor appointment app with booking, video visits, live chat and lab reports. React, Node.js, MongoDB and LiveKit. Run `npm run demo` to try it on your computer.
 
 ---
